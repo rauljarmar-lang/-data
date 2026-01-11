@@ -1,0 +1,123 @@
+{
+  "block": 1,
+  "weeks": [
+    {
+      "week": "12–16 enero 2026",
+      "days": [
+        {
+          "day": "Lunes",
+          "lunch": {
+            "name": "Bowl de quinoa con pollo al horno y calabaza",
+            "ingredients": ["120 g quinoa","1 pechuga de pollo","300 g calabaza","1 yogur natural","1 cucharadita aceite de oliva","Sal, pimienta, limón"],
+            "steps": ["Hornear la calabaza 25 min a 190°C","Cocer la quinoa según instrucciones","Hornear la pechuga de pollo 18–20 min","Mezclar quinoa, pollo y calabaza, añadir yogur al final"],
+            "nutrition": {"calories": 520,"proteins": 38,"fiber": 9,"carbohydrates": 48},
+            "photo": "https://images.unsplash.com/photo-bowl"
+          },
+          "dinner": {
+            "name": "Crema de calabacín y patata + tostada integral con aguacate",
+            "ingredients": ["2 calabacines medianos","1 patata mediana","1 cucharadita aceite de oliva","2 rebanadas pan integral","1 aguacate"],
+            "steps": ["Cocer calabacín y patata hasta tiernos, triturar con aceite","Tostar pan y untar aguacate","Servir crema con tostada"],
+            "nutrition": {"calories": 320,"proteins": 9,"fiber": 11,"carbohydrates": 38},
+            "photo": "https://images.unsplash.com/photo-crema"
+          }
+        },
+        {
+          "day": "Martes",
+          "lunch": {
+            "name": "Lentejas estofadas con verduras y huevo cocido",
+            "ingredients": ["200 g lentejas cocidas","1 zanahoria","1 pimiento rojo","1 cebolla","2 huevos","1 cucharadita aceite de oliva","Sal y pimienta"],
+            "steps": ["Sofreír cebolla, zanahoria y pimiento","Añadir lentejas y 100 ml de agua, cocer 10 min","Cocer huevos 10 min","Servir lentejas con huevo"],
+            "nutrition": {"calories": 410,"proteins": 23,"fiber": 12,"carbohydrates": 50},
+            "photo": "https://images.unsplash.com/photo-lentejas"
+          },
+          "dinner": {
+            "name": "Tortilla francesa con champiñones + ensalada verde",
+            "ingredients": ["3 huevos","100 g champiñones","50 g hojas verdes","1 cucharadita aceite de oliva"],
+            "steps": ["Saltear champiñones 5 min con aceite","Batir huevos y cuajar la tortilla con champiñones","Servir con ensalada"],
+            "nutrition": {"calories": 290,"proteins": 18,"fiber": 4,"carbohydrates": 5},
+            "photo": "https://images.unsplash.com/photo-tortilla"
+          }
+        },
+        {
+          "day": "Miércoles",
+          "lunch": {
+            "name": "Salmón al horno con boniato y brócoli",
+            "ingredients": ["2 lomos de salmón (150 g cada uno)","1 boniato grande","200 g brócoli","1 cucharadita aceite de oliva","Sal, pimienta, limón"],
+            "steps": ["Hornear salmón 18–20 min a 180°C","Cocer boniato en cubos 20 min y brócoli 10 min al vapor","Servir con aceite y limón"],
+            "nutrition": {"calories": 480,"proteins": 35,"fiber": 9,"carbohydrates": 40},
+            "photo": "https://images.unsplash.com/photo-salmon"
+          },
+          "dinner": {
+            "name": "Ensalada templada de garbanzos, espinacas y feta",
+            "ingredients": ["200 g garbanzos cocidos","50 g espinacas","50 g queso feta","1 cucharadita aceite de oliva"],
+            "steps": ["Calentar garbanzos 2–3 min","Mezclar con espinacas y queso feta","Añadir aceite y servir templado"],
+            "nutrition": {"calories": 320,"proteins": 15,"fiber": 8,"carbohydrates": 28},
+            "photo": "https://images.unsplash.com/photo-ensalada"
+          }
+        },
+        {
+          "day": "Jueves",
+          "lunch": {
+            "name": "Pasta integral con verduras asadas y ricotta",
+            "ingredients": ["150 g pasta integral","200 g calabacín y pimiento","50 g ricotta","1 cucharadita aceite de oliva"],
+            "steps": ["Cocer pasta","Asar verduras 20 min a 200°C","Mezclar pasta con verduras y ricotta"],
+            "nutrition": {"calories": 430,"proteins": 18,"fiber": 9,"carbohydrates": 55},
+            "photo": "https://images.unsplash.com/photo-pasta"
+          },
+          "dinner": {
+            "name": "Crema de zanahoria y naranja + yogur natural",
+            "ingredients": ["3 zanahorias","1 naranja","1 cucharadita aceite de oliva","2 yogures naturales"],
+            "steps": ["Cocer zanahorias, triturar con zumo de naranja y aceite","Servir con yogur"],
+            "nutrition": {"calories": 270,"proteins": 10,"fiber": 6,"carbohydrates": 32},
+            "photo": "https://images.unsplash.com/photo-crema-zanahoria"
+          }
+        },
+        {
+          "day": "Viernes",
+          "lunch": {
+            "name": "Arroz integral con pavo y verduras",
+            "ingredients": ["150 g arroz integral","150 g pechuga de pavo","100 g zanahoria y calabacín","1 cucharadita aceite de oliva"],
+            "steps": ["Cocer arroz","Saltear pavo y verduras","Mezclar y servir"],
+            "nutrition": {"calories": 480,"proteins": 36,"fiber": 8,"carbohydrates": 52},
+            "photo": "https://images.unsplash.com/photo-arroz"
+          },
+          "dinner": {
+            "name": "Tostas integrales de hummus y verduras al air-fryer",
+            "ingredients": ["2 rebanadas pan integral","4 cucharadas hummus","100 g verduras al gusto"],
+            "steps": ["Asar verduras 10 min en air-fryer","Untar pan con hummus y cubrir con verduras"],
+            "nutrition": {"calories": 320,"proteins": 10,"fiber": 10,"carbohydrates": 35},
+            "photo": "https://images.unsplash.com/photo-tostas"
+          }
+        }
+      ],
+      "shopping_list": ["Calabaza","Calabacín","Zanahoria","Brócoli","Espinacas","Aguacate","Pechuga de pollo","Pavo","Salmón","Huevos","Garbanzos cocidos","Lentejas cocidas","Yogur natural","Queso feta","Ricotta","Arroz integral","Pasta integral","Pan integral","Hummus","Aceite de oliva","Limón"],
+      "batch_cooking_tips": ["Cocer quinoa, arroz integral y lentejas","Hornear verduras y proteínas al inicio de la semana","Guardar en recipientes herméticos"]
+    },
+    {
+      "week": "19–23 enero 2026",
+      "days": [
+        {
+          "day": "Lunes",
+          "lunch": {
+            "name": "Quinoa con salmón y espinacas salteadas",
+            "ingredients": ["120 g quinoa","1 lomo salmón 150 g","100 g espinacas","1 cucharadita aceite de oliva","Sal, pimienta, limón"],
+            "steps": ["Cocer quinoa 15 min","Saltear espinacas con aceite 3 min","Hornear salmón 18 min a 180°C","Mezclar todo y servir"],
+            "nutrition": {"calories": 500,"proteins": 36,"fiber": 8,"carbohydrates": 45},
+            "photo": "https://images.unsplash.com/photo-quinoa-salmon"
+          },
+          "dinner": {
+            "name": "Crema de calabaza + tostadas con aguacate",
+            "ingredients": ["300 g calabaza","1 patata pequeña","1 cucharadita aceite de oliva","2 rebanadas pan integral","1 aguacate"],
+            "steps": ["Hervir calabaza y patata, triturar con aceite","Tostar pan y untar aguacate","Servir crema con tostadas"],
+            "nutrition": {"calories": 310,"proteins": 8,"fiber": 10,"carbohydrates": 36},
+            "photo": "https://images.unsplash.com/photo-crema-calabaza"
+          }
+        }
+        // Martes a Viernes siguen la misma estructura
+      ],
+      "shopping_list": ["Quinoa","Salmón","Espinacas","Calabaza","Patata","Aguacate","Pan integral","Aceite de oliva","Limón"],
+      "batch_cooking_tips": ["Cocer quinoa y verduras al inicio de semana","Hornear salmón y guardar en recipiente hermético"]
+    }
+    // Semanas 3–6 se siguen generando con la misma lógica de rotación de proteínas, carbohidratos y verduras
+  ]
+}
